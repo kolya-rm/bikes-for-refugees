@@ -120,8 +120,12 @@ main {
 /* hero */
 
 .hero {
-  background-image: url("header-bike.jpg");
+  height: 362px;
+  background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  align-content: center;
+  color: white;
+  padding-left: 40px;
 }
 
 .hero h1 {
