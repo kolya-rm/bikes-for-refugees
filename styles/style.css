@@ -35,7 +35,7 @@ p {
 }
 
 header,
-content,
+main,
 footer {
   padding: 0 1.5rem;
   max-width: 1200px;
@@ -95,12 +95,12 @@ header {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+  /* INSERT BUTTON STYfcLES HERE */
 
 
 /* Content */
 
-content {
+main {
   display: flex;
   flex-direction: column;
 }
@@ -240,7 +240,7 @@ footer p {
 /* Media queries */
 
 @media screen and (min-width: 992px) {
-  content {
+  main {
     flex-direction: row;
   }
 
