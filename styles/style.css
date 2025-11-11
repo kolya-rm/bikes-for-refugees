@@ -97,6 +97,18 @@ header {
 
   /* INSERT BUTTON STYfcLES HERE */
 
+.button-orange {
+  color: var(--white);
+  background-color: var(--orange-dark);
+  border-width: 0px;
+  border-radius: 4px;
+  padding: 0.5rem;
+}
+
+.button-orange:hover {
+  color: var(--orange-dark);
+  background-color: var(--white);
+}
 
 /* Content */
 
