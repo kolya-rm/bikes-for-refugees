@@ -218,6 +218,16 @@ article img {
   text-decoration: underline;
 }
 
+.main-article-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.main-article {
+  flex-basis: calc(40% + 30px);
+}
+
 .fa {
   margin-right: 0.5rem;
   color: var(--orange-dark);
